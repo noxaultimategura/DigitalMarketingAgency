@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>DigiSphere · Digital Marketing Agency</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Font Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ----- RESET & BASIS ----- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, system-ui, sans-serif;
+            background: #080e15;
+            background-image: radial-gradient(ellipse at 20% 30%, #0b2a1f 0%, #060b10 80%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.2rem;
+            color: #e3edf2;
+            line-height: 1.6;
+        }
+
+        /* ----- KONTENER UTAMA (glassmorphism premium) ----- */
+        .container {
+            max-width: 1280px;
+            width: 100%;
+            background: rgba(8, 20, 26, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(0, 230, 170, 0.10);
+            border-radius: 48px;
+            padding: 2.4rem 2.8rem;
+            box-shadow: 0 40px 80px -24px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(0, 255, 180, 0.05);
+            transition: padding 0.25s ease, border-radius 0.25s ease;
+        }
+
+        /* ============================================= */
+        /* ----- HEADER + LOGO (lebih elegan) ----- */
+        /* ============================================= */
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(0, 255, 180, 0.08);
+            padding-bottom: 1.2rem;
+            margin-bottom: 2rem;
+            gap: 0.8rem 1.5rem;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            flex-wrap: wrap;
+        }
+
+        .logo-icon {
+            width: 54px;
+            height: 54px;
+            background: linear-gradient(145deg, #0d3024, #07231b);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(42, 212, 160, 0.35);
+            box-shadow: 0 0 28px rgba(0, 230, 160, 0.08), inset 0 0 20px rgba(0, 230, 160, 0.03);
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .logo-icon:hover {
+            transform: scale(1.02);
+            border-color: #2ad4a0;
+            box-shadow: 0 0 40px rgba(0, 230, 160, 0.12);
+        }
+
+        .logo-icon i {
+            font-size: 28px;
+            color: #2ad4a0;
+            filter: drop-shadow(0 0 8px rgba(31, 191, 138, 0.3));
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 2rem;
+            letter-spacing: -0.03em;
+            background: linear-gradient(135deg, #bcf2e4, #3dd8a8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-text span {
+            font-weight: 300;
+            color: #8bb8cc;
+            -webkit-text-fill-color: #8bb8cc;
+            background: none;
+        }
+
+        .header-badge {
+            background: rgba(0, 230, 170, 0.06);
+            border: 1px solid rgba(42, 212, 160, 0.20);
+            border-radius: 60px;
+            padding: 0.4rem 1.6rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #bcf2e4;
+            letter-spacing: 0.15px;
+            white-space: nowrap;
+            backdrop-filter: blur(4px);
+        }
+
+        .header-badge i {
+            color: #2ad4a0;
+            margin-right: 6px;
+        }
+
+        /* ============================================= */
+        /* ----- KELOMPOK / ANGGOTA (chip elegan) ----- */
+        /* ============================================= */
+        .kelompok {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem 1.6rem;
+            background: rgba(0, 30, 22, 0.20);
+            border: 1px solid rgba(0, 255, 180, 0.06);
+            border-radius: 60px;
+            padding: 0.5rem 2rem 0.5rem 1.8rem;
+            margin-bottom: 2.2rem;
+            backdrop-filter: blur(6px);
+            font-weight: 500;
+            font-size: 0.92rem;
+        }
+
+        .kelompok i {
+            color: #2ad4a0;
+            margin-right: 0.3rem;
+            font-size: 0.85rem;
+        }
+
+        .kelompok .member {
+            color: #d4e8e0;
+            transition: 0.2s;
+            cursor: default;
+        }
+
+        .kelompok .member i {
+            color: #5fbb9a;
+            font-size: 0.75rem;
+            margin-right: 0.25rem;
+        }
+
+        .kelompok .member:hover {
+            color: #2ad4a0;
+        }
+
+        /* ============================================= */
+        /* ----- SECTION TITLE (lebih halus) ----- */
+        /* ============================================= */
+        .section {
+            margin-bottom: 2.2rem;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #d4f0e6;
+            border-left: 4px solid #2ad4a0;
+            padding-left: 1.2rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-shadow: 0 0 20px rgba(0, 255, 180, 0.04);
+        }
+
+        .section-title i {
+            color: #2ad4a0;
+            font-size: 1.25rem;
+            filter: drop-shadow(0 0 6px rgba(31, 191, 138, 0.2));
+        }
+
+        .section-content {
+            padding-left: 0.2rem;
+            line-height: 1.7;
+            color: #d4e3ed;
+        }
+
+        .section-content p {
+            margin-bottom: 0.8rem;
+        }
+
+        .section-content ul,
+        .section-content ol {
+            padding-left: 1.6rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .section-content li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ============================================= */
+        /* ----- GRID 2 KOLOM (rapi & seimbang) ----- */
+        /* ============================================= */
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        /* ============================================= */
+        /* ----- LIST DENGAN IKON (centang glow) ----- */
+        /* ============================================= */
+        .list-icon {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .list-icon li {
+            padding: 0.2rem 0 0.2rem 2rem;
+            position: relative;
+            margin-bottom: 0.15rem;
+        }
+
+        .list-icon li::before {
+            content: "\f00c";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 0.2rem;
+            color: #2ad4a0;
+            font-size: 0.9rem;
+            filter: drop-shadow(0 0 6px rgba(31, 191, 138, 0.25));
+        }
+
+        /* ============================================= */
+        /* ----- BADGE LAYANAN (premium chip) ----- */
+        /* ============================================= */
+        .badge-layanan {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem 0.9rem;
+            margin-top: 0.8rem;
+        }
+
+        .badge-layanan span {
+            background: rgba(0, 40, 30, 0.30);
+            backdrop-filter: blur(4px);
+            padding: 0.25rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: #c6f0e4;
+            border: 1px solid rgba(0, 255, 180, 0.10);
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+            transition: 0.2s;
+            cursor: pointer;
+            letter-spacing: 0.1px;
+        }
+
+        .badge-layanan span:hover {
+            background: rgba(0, 230, 160, 0.08);
+            border-color: rgba(42, 212, 160, 0.4);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 24px rgba(0, 230, 160, 0.06);
+        }
+
+        .badge-layanan span i {
+            color: #2ad4a0;
+            margin-right: 6px;
+            font-size: 0.75rem;
+        }
+
+        /* ============================================= */
+        /* ----- SLIDE CAROUSEL UNTUK LAYANAN ----- */
+        /* ============================================= */
+        .slide-wrapper {
+            overflow: hidden;
+            border-radius: 28px;
+            background: rgba(0, 30, 22, 0.12);
+            border: 1px solid rgba(0, 255, 180, 0.04);
+            margin-top: 0.8rem;
+            position: relative;
+        }
+
+        .slide-track {
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            will-change: transform;
+        }
+
+        .slide-item {
+            min-width: 100%;
+            padding: 1.6rem 1.8rem;
+            background: rgba(0, 20, 16, 0.20);
+            backdrop-filter: blur(4px);
+            border-radius: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .slide-item h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #bcf2e4;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .slide-item h4 i {
+            color: #2ad4a0;
+            font-size: 1.3rem;
+        }
+
+        .slide-item p {
+            color: #cde2da;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .slide-item .sub-detail {
+            margin-top: 0.3rem;
+            font-size: 0.85rem;
+            color: #8eb9ab;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.8rem;
+        }
+
+        .slide-item .sub-detail span {
+            background: rgba(0, 40, 30, 0.20);
+            padding: 0.1rem 0.8rem;
+            border-radius: 30px;
+            border: 1px solid rgba(0, 255, 180, 0.06);
+            font-size: 0.75rem;
+            color: #b2e0d0;
+        }
+
+        /* Indikator slide (dot) */
+        .slide-indicator {
+            display: flex;
+            justify-content: center;
+            gap: 0.6rem;
+            margin-top: 0.8rem;
+        }
+
+        .slide-indicator .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(42, 212, 160, 0.15);
+            border: 1px solid rgba(42, 212, 160, 0.10);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .slide-indicator .dot.active {
+            background: #2ad4a0;
+            border-color: #2ad4a0;
+            box-shadow: 0 0 16px rgba(42, 212, 160, 0.25);
+            transform: scale(1.15);
+        }
+
+        /* ============================================= */
+        /* ----- KE AHLIAN / MODAL (box glass) ----- */
+        /* ============================================= */
+        .keahlian-box {
+            background: rgba(0, 30, 22, 0.18);
+            backdrop-filter: blur(4px);
+            padding: 1.2rem 1.6rem;
+            border-radius: 28px;
+            border: 1px solid rgba(0, 255, 180, 0.06);
+        }
+
+        .keahlian-box .tag {
+            display: inline-block;
+            background: rgba(0, 20, 15, 0.35);
+            padding: 0.1rem 0.9rem;
+            border-radius: 30px;
+            margin: 0.15rem 0.2rem 0.15rem 0;
+            border: 1px solid rgba(31, 107, 85, 0.4);
+            font-size: 0.8rem;
+            color: #c6f0e2;
+            backdrop-filter: blur(2px);
+            transition: 0.15s;
+        }
+
+        .keahlian-box .tag i {
+            color: #2ad4a0;
+            margin-right: 4px;
+            font-size: 0.65rem;
+        }
+
+        /* ============================================= */
+        /* ----- ALUR KERJA (compact & elegan) ----- */
+        /* ============================================= */
+        .alur-langkah {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 0.9rem;
+            background: rgba(0, 30, 20, 0.15);
+            padding: 0.8rem 1.6rem;
+            border-radius: 60px;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(0, 255, 180, 0.04);
+        }
+
+        .alur-langkah span {
+            background: rgba(0, 15, 12, 0.25);
+            padding: 0.1rem 1.2rem;
+            border-radius: 60px;
+            border: 1px solid rgba(27, 107, 85, 0.25);
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #d5f0e4;
+            letter-spacing: 0.1px;
+        }
+
+        .alur-langkah i {
+            color: #2ad4a0;
+            margin-right: 0.4rem;
+            font-size: 0.8rem;
+        }
+
+        /* ============================================= */
+        /* ----- HIGHLIGHT BOX (mengapa) ----- */
+        /* ============================================= */
+        .highlight-box {
+            background: rgba(0, 40, 30, 0.18);
+            border-radius: 28px;
+            padding: 0.8rem 1.8rem;
+            border-left: 4px solid #2ad4a0;
+            backdrop-filter: blur(4px);
+        }
+
+        /* ============================================= */
+        /* ----- FOOTER (minimalis) ----- */
+        /* ============================================= */
+        .footer-note {
+            margin-top: 2.8rem;
+            border-top: 1px solid rgba(0, 255, 180, 0.06);
+            padding-top: 1.5rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #7a9b8f;
+            letter-spacing: 0.2px;
+        }
+
+        .footer-note i {
+            color: #2ad4a0;
+            margin: 0 6px;
+        }
+
+        /* ============================================= */
+        /* ----- RESPONSIVE : SUPER RAPI untuk HP & TABLET ----- */
+        /* ============================================= */
+
+        /* --- Tablet (768px - 1024px) --- */
+        @media screen and (max-width: 1024px) {
+            .container {
+                padding: 2rem 2rem;
+                border-radius: 40px;
+            }
+
+            .grid-2col {
+                gap: 1.6rem;
+            }
+
+            .logo-text {
+                font-size: 1.8rem;
+            }
+
+            .header-badge {
+                font-size: 0.8rem;
+                padding: 0.3rem 1.2rem;
+            }
+
+            .kelompok {
+                font-size: 0.85rem;
+                padding: 0.4rem 1.6rem;
+                gap: 0.3rem 1.2rem;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .slide-item {
+                padding: 1.2rem 1.4rem;
+            }
+        }
+
+        /* --- HP umum (481px - 767px) --- */
+        @media screen and (max-width: 767px) {
+            body {
+                padding: 0.8rem;
+            }
+
+            .container {
+                padding: 1.6rem 1.4rem;
+                border-radius: 32px;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.6rem;
+                padding-bottom: 1rem;
+                margin-bottom: 1.6rem;
+            }
+
+            .logo-area {
+                gap: 0.7rem;
+            }
+
+            .logo-icon {
+                width: 48px;
+                height: 48px;
+                border-radius: 16px;
+            }
+
+            .logo-icon i {
+                font-size: 24px;
+            }
+
+            .logo-text {
+                font-size: 1.6rem;
+            }
+
+            .header-badge {
+                font-size: 0.75rem;
+                padding: 0.2rem 1rem;
+                align-self: flex-start;
+            }
+
+            .kelompok {
+                font-size: 0.78rem;
+                padding: 0.3rem 1.2rem;
+                gap: 0.2rem 1rem;
+                margin-bottom: 1.6rem;
+                border-radius: 40px;
+            }
+
+            .kelompok i {
+                font-size: 0.75rem;
+            }
+
+            .grid-2col {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .section {
+                margin-bottom: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.15rem;
+                padding-left: 0.9rem;
+                gap: 0.6rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .section-title i {
+                font-size: 1.1rem;
+            }
+
+            .section-content {
+                font-size: 0.92rem;
+                line-height: 1.65;
+            }
+
+            .badge-layanan span {
+                font-size: 0.75rem;
+                padding: 0.15rem 0.9rem;
+            }
+
+            .keahlian-box {
+                padding: 1rem 1.2rem;
+            }
+
+            .keahlian-box .tag {
+                font-size: 0.72rem;
+                padding: 0.05rem 0.7rem;
+            }
+
+            .alur-langkah {
+                padding: 0.6rem 1rem;
+                gap: 0.4rem 0.7rem;
+                border-radius: 40px;
+            }
+
+            .alur-langkah span {
+                font-size: 0.75rem;
+                padding: 0.05rem 0.8rem;
+            }
+
+            .alur-langkah i {
+                font-size: 0.7rem;
+            }
+
+            .highlight-box {
+                padding: 0.6rem 1.2rem;
+                border-radius: 20px;
+            }
+
+            .footer-note {
+                font-size: 0.75rem;
+                margin-top: 2rem;
+                padding-top: 1rem;
+            }
+
+            .slide-item {
+                padding: 1rem 1.2rem;
+            }
+
+            .slide-item h4 {
+                font-size: 1rem;
+            }
+
+            .slide-item p {
+                font-size: 0.85rem;
+            }
+
+            .slide-item .sub-detail span {
+                font-size: 0.7rem;
+            }
+        }
+
+        /* --- HP kecil (sampai 480px) --- */
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 0.5rem;
+            }
+
+            .container {
+                padding: 1.2rem 0.9rem;
+                border-radius: 28px;
+            }
+
+            .logo-icon {
+                width: 42px;
+                height: 42px;
+                border-radius: 14px;
+            }
+
+            .logo-icon i {
+                font-size: 20px;
+            }
+
+            .logo-text {
+                font-size: 1.3rem;
+            }
+
+            .header-badge {
+                font-size: 0.65rem;
+                padding: 0.15rem 0.8rem;
+            }
+
+            .kelompok {
+                font-size: 0.68rem;
+                padding: 0.2rem 0.9rem;
+                gap: 0.15rem 0.7rem;
+                border-radius: 30px;
+                margin-bottom: 1.2rem;
+            }
+
+            .kelompok i {
+                font-size: 0.65rem;
+            }
+
+            .kelompok .member i {
+                font-size: 0.6rem;
+            }
+
+            .section-title {
+                font-size: 1rem;
+                padding-left: 0.7rem;
+                gap: 0.4rem;
+                margin-bottom: 0.6rem;
+                border-left-width: 3px;
+            }
+
+            .section-title i {
+                font-size: 0.95rem;
+            }
+
+            .section-content {
+                font-size: 0.85rem;
+                line-height: 1.6;
+            }
+
+            .section-content p {
+                margin-bottom: 0.6rem;
+            }
+
+            .section-content ul,
+            .section-content ol {
+                padding-left: 1.2rem;
+            }
+
+            .badge-layanan {
+                gap: 0.4rem 0.6rem;
+            }
+
+            .badge-layanan span {
+                font-size: 0.65rem;
+                padding: 0.1rem 0.7rem;
+            }
+
+            .badge-layanan span i {
+                font-size: 0.6rem;
+                margin-right: 4px;
+            }
+
+            .keahlian-box {
+                padding: 0.8rem 0.9rem;
+                border-radius: 20px;
+            }
+
+            .keahlian-box .tag {
+                font-size: 0.65rem;
+                padding: 0.05rem 0.6rem;
+                margin: 0.1rem 0.1rem 0.1rem 0;
+            }
+
+            .keahlian-box .tag i {
+                font-size: 0.55rem;
+            }
+
+            .alur-langkah {
+                padding: 0.4rem 0.8rem;
+                gap: 0.3rem 0.5rem;
+                border-radius: 30px;
+            }
+
+            .alur-langkah span {
+                font-size: 0.65rem;
+                padding: 0.05rem 0.6rem;
+            }
+
+            .alur-langkah i {
+                font-size: 0.6rem;
+                margin-right: 0.25rem;
+            }
+
+            .highlight-box {
+                padding: 0.5rem 0.9rem;
+                border-radius: 16px;
+                border-left-width: 3px;
+            }
+
+            .footer-note {
+                font-size: 0.65rem;
+                margin-top: 1.6rem;
+                padding-top: 0.8rem;
+            }
+
+            .list-icon li {
+                padding: 0.1rem 0 0.1rem 1.6rem;
+            }
+
+            .list-icon li::before {
+                font-size: 0.75rem;
+                top: 0.1rem;
+            }
+
+            .slide-item {
+                padding: 0.8rem 0.9rem;
+            }
+
+            .slide-item h4 {
+                font-size: 0.9rem;
+            }
+
+            .slide-item p {
+                font-size: 0.8rem;
+            }
+
+            .slide-item .sub-detail span {
+                font-size: 0.65rem;
+                padding: 0.05rem 0.6rem;
+            }
+
+            .slide-indicator .dot {
+                width: 8px;
+                height: 8px;
+            }
+        }
+
+        /* --- Landscape pada HP (tinggi kecil) --- */
+        @media screen and (orientation: landscape) and (max-height: 500px) {
+            body {
+                padding: 0.3rem 0.8rem;
+            }
+
+            .container {
+                padding: 0.8rem 1.2rem;
+                border-radius: 24px;
+            }
+
+            .header {
+                flex-direction: row;
+                padding-bottom: 0.5rem;
+                margin-bottom: 0.8rem;
+                gap: 0.5rem 1rem;
+            }
+
+            .logo-icon {
+                width: 36px;
+                height: 36px;
+                border-radius: 12px;
+            }
+
+            .logo-icon i {
+                font-size: 18px;
+            }
+
+            .logo-text {
+                font-size: 1.2rem;
+            }
+
+            .header-badge {
+                font-size: 0.6rem;
+                padding: 0.1rem 0.7rem;
+            }
+
+            .kelompok {
+                font-size: 0.6rem;
+                padding: 0.15rem 0.8rem;
+                gap: 0.1rem 0.6rem;
+                margin-bottom: 0.8rem;
+                border-radius: 30px;
+            }
+
+            .kelompok i {
+                font-size: 0.6rem;
+            }
+
+            .section {
+                margin-bottom: 0.6rem;
+            }
+
+            .section-title {
+                font-size: 0.9rem;
+                padding-left: 0.6rem;
+                margin-bottom: 0.3rem;
+                border-left-width: 3px;
+            }
+
+            .section-title i {
+                font-size: 0.8rem;
+            }
+
+            .section-content {
+                font-size: 0.75rem;
+                line-height: 1.5;
+            }
+
+            .section-content p {
+                margin-bottom: 0.3rem;
+            }
+
+            .grid-2col {
+                gap: 0.6rem;
+            }
+
+            .badge-layanan span {
+                font-size: 0.6rem;
+                padding: 0.05rem 0.6rem;
+            }
+
+            .keahlian-box {
+                padding: 0.5rem 0.8rem;
+                border-radius: 16px;
+            }
+
+            .keahlian-box .tag {
+                font-size: 0.6rem;
+                padding: 0.05rem 0.5rem;
+            }
+
+            .alur-langkah {
+                padding: 0.3rem 0.8rem;
+                gap: 0.2rem 0.5rem;
+                border-radius: 24px;
+            }
+
+            .alur-langkah span {
+                font-size: 0.6rem;
+                padding: 0.05rem 0.5rem;
+            }
+
+            .alur-langkah i {
+                font-size: 0.55rem;
+                margin-right: 0.2rem;
+            }
+
+            .highlight-box {
+                padding: 0.3rem 0.8rem;
+                border-radius: 14px;
+                border-left-width: 3px;
+            }
+
+            .footer-note {
+                font-size: 0.6rem;
+                margin-top: 0.8rem;
+                padding-top: 0.5rem;
+            }
+
+            .list-icon li {
+                padding: 0.05rem 0 0.05rem 1.3rem;
+            }
+
+            .list-icon li::before {
+                font-size: 0.65rem;
+                top: 0.05rem;
+            }
+
+            .slide-item {
+                padding: 0.5rem 0.8rem;
+            }
+
+            .slide-item h4 {
+                font-size: 0.8rem;
+            }
+
+            .slide-item p {
+                font-size: 0.7rem;
+            }
+
+            .slide-item .sub-detail span {
+                font-size: 0.6rem;
+                padding: 0.05rem 0.5rem;
+            }
+
+            .slide-indicator .dot {
+                width: 7px;
+                height: 7px;
+            }
+        }
+
+        /* --- Tablet landscape (769px - 1024px) --- */
+        @media screen and (min-width: 769px) and (max-width: 1024px) and (orientation: landscape) {
+            .container {
+                padding: 1.8rem 2rem;
+            }
+
+            .grid-2col {
+                gap: 1.8rem;
+            }
+        }
+
+        /* --- Layar besar (laptop / PC) --- */
+        @media screen and (min-width: 1400px) {
+            .container {
+                max-width: 1400px;
+                padding: 3rem 3.5rem;
+            }
+
+            .logo-text {
+                font-size: 2.4rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .section-content {
+                font-size: 1.02rem;
+            }
+        }
+
+        /* --- Monitor besar --- */
+        @media screen and (min-width: 1920px) {
+            body {
+                padding: 3rem 6rem;
+            }
+
+            .container {
+                max-width: 1700px;
+                padding: 4rem 5rem;
+                border-radius: 60px;
+            }
+
+            .section-title {
+                font-size: 2.1rem;
+            }
+
+            .section-content {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* ============================================= */
+        /* ----- SENTUHAN AKHIR (glow halus) ----- */
+        /* ============================================= */
+        .glow-line {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, #2ad4a0, transparent);
+            margin-top: 0.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container" id="app">
+
+        <!-- ===== HEADER + LOGO ===== -->
+        <div class="header">
+            <div class="logo-area">
+                <div class="logo-icon" id="logoClick">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="logo-text">
+                    Digi<span>Sphere</span>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fas fa-arrow-trend-up"></i> Digital Marketing Agency
+            </div>
+        </div>
+
+        <!-- ===== KELOMPOK / ANGGOTA ===== -->
+        <div class="kelompok">
+            <span><i class="fas fa-users"></i> Kelompok 3</span>
+            <span class="member"><i class="fas fa-user-check"></i> Febi Adistia S.</span>
+            <span class="member"><i class="fas fa-user-check"></i> Kartika Apriliyanti</span>
+            <span class="member"><i class="fas fa-user-check"></i> Ricky Dwi Aruna</span>
+            <span class="member"><i class="fas fa-user-check"></i> Syahwal Arya S.</span>
+        </div>
+
+        <!-- ===== 1. PRODUKSI / JASA ===== -->
+        <div class="section">
+            <div class="section-title"><i class="fas fa-cubes"></i> Produksi / Jasa yang Ditawarkan</div>
+            <div class="section-content">
+                <p>Perkembangan teknologi informasi dan internet telah mengubah cara masyarakat mencari informasi,
+                    berbelanja, dan memasarkan produk. Saat ini hampir semua pelaku usaha memanfaatkan media digital
+                    untuk memperluas jangkauan pasar. Namun, masih banyak pelaku UMKM yang belum memiliki identitas
+                    visual maupun strategi pemasaran digital yang baik.</p>
+                <p><strong>Jasa yang kami buat</strong> hadir sebagai solusi bagi para pelaku usaha yang ingin
+                    mengembangkan bisnisnya di era digital. Kami menyediakan berbagai layanan, seperti pembuatan logo,
+                    pembuatan website, pengelolaan media sosial, branding, dan pembuatan konten promosi digital. Dengan
+                    layanan tersebut, kami membantu pelanggan membangun identitas bisnis yang lebih profesional,
+                    meningkatkan kepercayaan konsumen, serta memperluas jangkauan pemasaran melalui media digital.
+                    Seiring dengan perkembangan teknologi dan meningkatnya kebutuhan pemasaran online, usaha jasa ini
+                    memiliki peluang yang sangat baik untuk terus berkembang.</p>
+            </div>
+        </div>
+
+        <!-- ===== GRID 2: TUJUAN + TARGET ===== -->
+        <div class="grid-2col">
+            <div class="section">
+                <div class="section-title"><i class="fas fa-bullseye"></i> Tujuan Usaha</div>
+                <div class="section-content">
+                    <p>Digital Marketing Agency bertujuan untuk membantu pelaku usaha membangun citra bisnis yang
+                        profesional, meningkatkan promosi melalui media digital, memperluas jangkauan pasar, serta
+                        memberikan solusi pemasaran yang efektif agar mampu bersaing di era digital.</p>
+                </div>
+            </div>
+            <div class="section">
+                <div class="section-title"><i class="fas fa-crosshairs"></i> Target Pasar</div>
+                <div class="section-content">
+                    <p>Target pasar kami adalah pelaku Usaha Mikro, Kecil, dan Menengah (UMKM), seperti usaha kuliner,
+                        toko pakaian, jasa kecantikan, toko online, usaha rumahan, startup, hingga personal branding.
+                        Sebagian besar pelanggan berusia 20–45 tahun yang aktif menggunakan media sosial tetapi belum
+                        memiliki kemampuan atau waktu untuk mengelola pemasaran digital secara profesional.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== MENGAPA JASA DIBUTUHKAN ===== -->
+        <div class="section">
+            <div class="section-title"><i class="fas fa-question-circle"></i> Mengapa Jasa Ini Dibutuhkan</div>
+            <div class="section-content highlight-box">
+                <p>Banyak pelaku usaha memiliki produk yang berkualitas, tetapi kurang dikenal karena belum memiliki
+                    logo, website, maupun konten promosi yang menarik. Akibatnya, usaha terlihat kurang profesional dan
+                    sulit bersaing. Melalui jasa Digital Marketing Agency, pelanggan dapat memperoleh identitas usaha
+                    yang lebih baik, media promosi yang profesional, serta strategi pemasaran yang lebih efektif
+                    sehingga lebih mudah dikenal dan dipercaya masyarakat.</p>
+            </div>
+        </div>
+
+        <!-- ===== LAYANAN + SLIDE CAROUSEL ===== -->
+        <div class="section">
+            <div class="section-title"><i class="fas fa-list-ul"></i> Layanan yang Ditawarkan</div>
+            <div class="section-content">
+                <ul class="list-icon">
+                    <li>Pembuatan logo dan branding usaha.</li>
+                    <li>Pembuatan website (Company Profile, Landing Page, Website UMKM, dan Toko Online).</li>
+                    <li>Pengelolaan media sosial (Instagram, Facebook, TikTok, LinkedIn, dan X).</li>
+                    <li>Pembuatan konten digital seperti desain grafis, poster, video promosi, dan copywriting.</li>
+                    <li>Search Engine Optimization (SEO).</li>
+                    <li>Pengelolaan iklan digital (Social Media Ads).</li>
+                    <li>Analisis dan laporan hasil pemasaran digital.</li>
+                </ul>
+
+                <!-- BADGE LAYANAN (tombol slide) -->
+                <div class="badge-layanan" id="slideButtons">
+                    <span data-slide="0"><i class="fas fa-paint-brush"></i> Branding</span>
+                    <span data-slide="1"><i class="fas fa-code"></i> Website</span>
+                    <span data-slide="2"><i class="fas fa-hashtag"></i> Medsos</span>
+                    <span data-slide="3"><i class="fas fa-video"></i> Konten</span>
+                    <span data-slide="4"><i class="fas fa-chart-line"></i> SEO & Iklan</span>
+                    <span data-slide="5"><i class="fas fa-file-signature"></i> Copywriting</span>
+                </div>
+
+                <!-- SLIDE WRAPPER -->
+                <div class="slide-wrapper">
+                    <div class="slide-track" id="slideTrack">
+                        <!-- Slide 0: Branding -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-paint-brush"></i> Branding</h4>
+                            <p>Membangun identitas visual yang kuat dan konsisten untuk bisnis Anda. Mulai dari logo,
+                                palet warna, tipografi, hingga panduan merek yang profesional.</p>
+                            <div class="sub-detail">
+                                <span>Logo</span>
+                                <span>Identitas Visual</span>
+                                <span>Strategi Merek</span>
+                            </div>
+                        </div>
+                        <!-- Slide 1: Website -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-code"></i> Website</h4>
+                            <p>Pembuatan website modern dan responsif: Company Profile, Landing Page, Website UMKM,
+                                hingga Toko Online yang siap meningkatkan kredibilitas dan penjualan.</p>
+                            <div class="sub-detail">
+                                <span>Company Profile</span>
+                                <span>Landing Page</span>
+                                <span>Toko Online</span>
+                            </div>
+                        </div>
+                        <!-- Slide 2: Medsos -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-hashtag"></i> Medsos</h4>
+                            <p>Pengelolaan media sosial profesional untuk Instagram, Facebook, TikTok, LinkedIn, dan X.
+                                Konten terjadwal, interaksi aktif, dan growth yang terukur.</p>
+                            <div class="sub-detail">
+                                <span>Instagram</span>
+                                <span>TikTok</span>
+                                <span>LinkedIn</span>
+                            </div>
+                        </div>
+                        <!-- Slide 3: Konten -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-video"></i> Konten</h4>
+                            <p>Produksi konten digital berkualitas: desain grafis, poster, video promosi, dan
+                                copywriting yang menarik untuk menarik perhatian audiens target.</p>
+                            <div class="sub-detail">
+                                <span>Desain Grafis</span>
+                                <span>Video Promosi</span>
+                                <span>Copywriting</span>
+                            </div>
+                        </div>
+                        <!-- Slide 4: SEO & Iklan -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-chart-line"></i> SEO & Iklan</h4>
+                            <p>Optimasi mesin pencari (SEO) dan pengelolaan iklan digital (Social Media Ads) untuk
+                                menjangkau lebih banyak pelanggan potensial secara efektif.</p>
+                            <div class="sub-detail">
+                                <span>SEO</span>
+                                <span>Google Ads</span>
+                                <span>Social Media Ads</span>
+                            </div>
+                        </div>
+                        <!-- Slide 5: Copywriting -->
+                        <div class="slide-item">
+                            <h4><i class="fas fa-file-signature"></i> Copywriting</h4>
+                            <p>Penulisan teks promosi, caption media sosial, artikel blog, dan materi pemasaran lainnya
+                                yang persuasif dan sesuai dengan target audiens.</p>
+                            <div class="sub-detail">
+                                <span>Caption</span>
+                                <span>Artikel</span>
+                                <span>Teks Promosi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INDICATOR DOT -->
+                <div class="slide-indicator" id="slideIndicator">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                    <span class="dot" data-slide="5"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== GRID: KE AHLIAN & MODAL + STRATEGI PROMOSI ===== -->
+        <div class="grid-2col">
+            <div class="section">
+                <div class="section-title"><i class="fas fa-tools"></i> Keahlian & Modal</div>
+                <div class="section-content keahlian-box">
+                    <p><strong><i class="fas fa-brain" style="color:#2ad4a0;"></i> Keahlian:</strong></p>
+                    <div>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Digital Marketing</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Desain Grafis</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> SEO</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Copywriting</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Web Dev</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Video Editing</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Komunikasi</span>
+                        <span class="tag"><i class="fas fa-circle-check"></i> Analisis Data</span>
+                    </div>
+                    <p style="margin-top: 1.2rem;"><strong><i class="fas fa-laptop" style="color:#2ad4a0;"></i> Modal
+                            utama:</strong> Laptop/komputer, smartphone, koneksi internet, serta software pendukung
+                        seperti Canva, Adobe Photoshop, Adobe Illustrator, CapCut, Adobe Premiere Pro, Google Analytics,
+                        Google Ads, Meta Business Suite, dan Google Workspace.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title"><i class="fas fa-bullhorn"></i> Strategi Promosi</div>
+                <div class="section-content">
+                    <p>Promosi dilakukan melalui media sosial, website resmi, WhatsApp Business, Google Business
+                        Profile, serta membagikan portofolio hasil pekerjaan. Selain promosi digital, kami juga
+                        melakukan pendekatan langsung kepada pelaku UMKM, mengikuti kegiatan komunitas, dan menawarkan
+                        paket layanan sesuai kebutuhan pelanggan. Keberhasilan promosi dievaluasi melalui jumlah
+                        pelanggan baru, kepuasan pelanggan, serta banyaknya proyek yang berhasil diselesaikan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== ALUR KERJA ===== -->
+        <div class="section">
+            <div class="section-title"><i class="fas fa-arrow-right"></i> Alur Kerja</div>
+            <div class="section-content">
+                <div class="alur-langkah">
+                    <span><i class="fas fa-comments"></i> Konsultasi</span>
+                    <span><i class="fas fa-clipboard-list"></i> Kebutuhan & strategi</span>
+                    <span><i class="fas fa-file-alt"></i> Proposal</span>
+                    <span><i class="fas fa-laptop-code"></i> Mengerjakan proyek</span>
+                    <span><i class="fas fa-upload"></i> Publikasi</span>
+                    <span><i class="fas fa-check-double"></i> Evaluasi & laporan</span>
+                </div>
+                <p style="margin-top: 0.9rem;">Proses kerja dimulai dari konsultasi dengan klien, menentukan kebutuhan
+                    dan strategi pemasaran, menyusun proposal, mengerjakan proyek, mempublikasikan hasil, melakukan
+                    evaluasi, dan memberikan laporan kepada pelanggan.</p>
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer-note">
+            <i class="fas fa-bolt"></i> DigiSphere — solusi pemasaran digital untuk UMKM <i
+                class="fas fa-arrow-right"></i> siap berkembang di era digital
+        </div>
+    </div>
+
+    <!-- ===== JAVASCRIPT : SLIDE + INTERAKSI ===== -->
+    <script>
+        (function () {
+            const track = document.getElementById('slideTrack');
+            const buttons = document.querySelectorAll('#slideButtons span');
+            const dots = document.querySelectorAll('#slideIndicator .dot');
+            let currentSlide = 0;
+            const totalSlides = 6;
+
+            // Fungsi untuk pindah slide
+            function goToSlide(index) {
+                if (index < 0) index = 0;
+                if (index >= totalSlides) index = totalSlides - 1;
+                currentSlide = index;
+                track.style.transform = 'translateX(-' + (index * 100) + '%)';
+
+                // Update active dot
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === index);
+                });
+            }
+
+            // Event listener untuk tombol badge
+            buttons.forEach((btn) => {
+                btn.addEventListener('click', function (e) {
+                    const slideIndex = parseInt(this.getAttribute('data-slide'), 10);
+                    if (!isNaN(slideIndex)) {
+                        goToSlide(slideIndex);
+                    }
+                });
+            });
+
+            // Event listener untuk dot indicator
+            dots.forEach((dot) => {
+                dot.addEventListener('click', function (e) {
+                    const slideIndex = parseInt(this.getAttribute('data-slide'), 10);
+                    if (!isNaN(slideIndex)) {
+                        goToSlide(slideIndex);
+                    }
+                });
+            });
+
+            // Logo klik (info)
+            const logo = document.getElementById('logoClick');
+            if (logo) {
+                logo.addEventListener('click', function () {
+                    alert('⚡ DigiSphere \nDigital Marketing Agency — teknologi hijau biru hitam.');
+                });
+            }
+
+            // Orientasi dataset (debug)
+            const updateOrientation = () => {
+                const isLandscape = window.innerWidth > window.innerHeight;
+                document.body.dataset.orientasi = isLandscape ? 'landscape' : 'portrait';
+            };
+            window.addEventListener('resize', updateOrientation);
+            updateOrientation();
+
+            console.log('✨ DigiSphere · super aesthetic & slide carousel siap.');
+        })();
+    </script>
+</body>
+
+</html>
